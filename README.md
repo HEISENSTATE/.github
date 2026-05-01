@@ -3,7 +3,7 @@
 A German hardcore roleplay server built from scratch on FiveM.
 
 We are building a serious long term RP project focused on realism, technical quality and meaningful gameplay systems. No pay to win and no shortcuts.
-This project is developed entirely in our free time. It is a hobby project and not a paid position.
+This project is developed entirely in our free time. It is a hobby project and not a paid position.  
 🇩🇪 Community and server language is German
 
 ## What we build
@@ -39,8 +39,8 @@ Most of our work is private. Selected components and tools may be open sourced i
 
 ## Links
 
-🌐 https://heisenstate.de
-💬 https://go.heisenstate.de/dc
-📧 [kontakt@heisenstate.de](mailto:kontakt@heisenstate.de)
+🌐 https://heisenstate.de  
+💬 https://go.heisenstate.de/dc  
+📧 [kontakt@heisenstate.de](mailto:kontakt@heisenstate.de)  
 
 Website design and infrastructure by https://wesa-it.eu
